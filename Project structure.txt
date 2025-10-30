@@ -1,0 +1,38 @@
+property-rental-platform/
+├── src/
+│   ├── components/
+│   │   ├── auth/
+│   │   │   ├── LoginForm.jsx          (Step 2)
+│   │   │   ├── SignupForm.jsx         (Step 2)
+│   │   │   ├── RoleSelection.jsx      (Step 2)
+│   │   │   ├── IDUpload.jsx           (Step 3)
+│   │   │   └── VerifyEmail.jsx        (Optional)
+│   │   ├── lessor/
+│   │   │   ├── LessorDashboard.jsx    (Step 4)
+│   │   │   ├── PropertyForm.jsx       (Step 5)
+│   │   │   └── PropertyCard.jsx       (Step 5)
+│   │   ├── tenant/
+│   │   │   ├── TenantHomePage.jsx     (Step 6)
+│   │   │   ├── FilterBar.jsx          (Step 7)
+│   │   │   ├── PropertyGrid.jsx       (Step 7)
+│   │   │   └── PropertyModal.jsx      (Step 8)
+│   │   ├── admin/
+│   │   │   ├── AdminDashboard.jsx     (Step 9)
+│   │   │   ├── PendingProperties.jsx  (Step 9)
+│   │   │   └── UserManagement.jsx     (Step 9)
+│   │   └── shared/
+│   │       ├── Navbar.jsx             (Step 10)
+│   │       ├── ProtectedRoute.jsx     (Step 3)
+│   │       └── LoadingSpinner.jsx     (Step 3)
+│   ├── lib/
+│   │   ├── supabaseClient.js          (Step 1 - NOW)
+│   │   └── helpers.js                 (Step 3)
+│   ├── App.jsx                        (Step 1 - NOW)
+│   ├── main.jsx                       (Already exists)
+│   └── index.css                      (Step 1 - NOW)
+├── .env.local                         (Step 1 - NOW)
+├── .gitignore                         (Step 1 - NOW)
+├── tailwind.config.js                 (Step 1 - NOW)
+├── package.json                       (Already exists)
+├── vite.config.js                     (Already exists)
+└── index.html                         (Already exists)
